@@ -1,0 +1,10 @@
+# Həftə 3 — əsas asılılıqlar
+# Quraşdırma:  python -m venv .venv && .venv\Scripts\activate && pip install -r requirements.txt
+duckdb==2.0.1
+duckdb-engine==0.17.0
+SQLAlchemy==2.1.10
+pandas==3.1.2
+pillow==13.0.0
+
+# kod üslubu (könüllü, ayrıca quraşdırılır):  pip install sqlfluff==4.6.0
+#   sqlfluff lint queries/

@@ -1,0 +1,25 @@
+# ---- xam data və baza faylı (təhvil verilmir, generatorla bərpa olunur) ----
+data/
+*.duckdb
+*.duckdb.wal
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- virtual mühit ----
+.venv/
+venv/
+env/
+
+# ---- müvəqqəti ----
+*.tmp
+*.bak
+
+# ---- OS / IDE ----
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
