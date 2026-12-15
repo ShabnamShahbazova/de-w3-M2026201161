@@ -1,0 +1,56 @@
+=== Həftə tapşırığı — addım: 01_load_schema ===
+student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
+whoami  : enleul001\amin
+date    : 2026-12-15 10:18:43 +04:00
+os      : nt  python: 3.12.10
+------------------------------------------------------------------------------
+PS> python src/check_db.py
+Cədvəl sətir sayları
+  dim_date         332
+  dim_branch         3
+  dim_item         300
+  dim_person       851
+  fact_event    25,000
+
+Məhdudiyyətlər (duckdb_constraints)
+  dim_branch   PRIMARY KEY  PRIMARY KEY(branch_sk)
+  dim_branch   UNIQUE       UNIQUE(branch_name)
+  dim_date     CHECK        CHECK(("month" BETWEEN 1 AND 12))
+  dim_date     CHECK        CHECK(("quarter" BETWEEN 1 AND 4))
+  dim_date     CHECK        CHECK(("year" BETWEEN 2000 AND 2100))
+  dim_date     CHECK        CHECK((day_of_month BETWEEN 1 AND 31))
+  dim_date     CHECK        CHECK((day_of_week BETWEEN 1 AND 7))
+  dim_date     CHECK        CHECK((length(year_month) = 7))
+  dim_date     PRIMARY KEY  PRIMARY KEY(date_key)
+  dim_item     CHECK        CHECK((category IN ('A', 'B', 'C', 'D')))
+  dim_item     CHECK        CHECK((price > 0))
+  dim_item     PRIMARY KEY  PRIMARY KEY(item_sk)
+  dim_item     UNIQUE       UNIQUE(item_id)
+  dim_person   CHECK        CHECK(((is_current AND (valid_to IS NULL)) OR ((NOT is_current) AND (valid_to IS NOT NULL))))
+  dim_person   CHECK        CHECK(((valid_to IS NULL) OR (valid_to >= valid_from)))
+  dim_person   CHECK        CHECK((plan IN ('standart', 'premium')))
+  dim_person   FOREIGN KEY  FOREIGN KEY (branch_sk) REFERENCES dim_branch(branch_sk)
+  dim_person   PRIMARY KEY  PRIMARY KEY(person_sk)
+  dim_person   UNIQUE       UNIQUE(person_id, valid_from)
+  fact_event   CHECK        CHECK((quantity BETWEEN 1 AND 20))
+  fact_event   CHECK        CHECK((revenue >= 0))
+  fact_event   CHECK        CHECK((unit_price > 0))
+  fact_event   FOREIGN KEY  FOREIGN KEY (branch_sk) REFERENCES dim_branch(branch_sk)
+  fact_event   FOREIGN KEY  FOREIGN KEY (date_key) REFERENCES dim_date(date_key)
+  fact_event   FOREIGN KEY  FOREIGN KEY (item_sk) REFERENCES dim_item(item_sk)
+  fact_event   FOREIGN KEY  FOREIGN KEY (person_sk) REFERENCES dim_person(person_sk)
+  fact_event   PRIMARY KEY  PRIMARY KEY(event_id)
+
+Referensial bütövlük (hər biri 0 olmalıdır)
+  fakt → dim_date      0
+  fakt → dim_person    0
+  fakt → dim_item      0
+  fakt → dim_branch    0
+
+SCD 2 interval bütövlüyü (hər biri 0 olmalıdır)
+  valid_to < valid_from        0
+  is_current uyğunsuzluğu      0
+  kəsişən versiyalar           0
+  cari versiyası olmayan şəxs  0
+
+dim_date: 2026-01-01 … 2026-11-28  (332 gün)

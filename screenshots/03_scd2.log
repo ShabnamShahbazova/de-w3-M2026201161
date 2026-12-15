@@ -1,0 +1,18 @@
+=== Həftə tapşırığı — addım: 03_scd2 ===
+student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
+whoami  : enleul001\amin
+date    : 2026-12-15 10:18:47 +04:00
+os      : nt  python: 3.12.10
+------------------------------------------------------------------------------
+PS> python src/scd2.py
+{'rows': 851, 'persons': 800, 'persons_with_changes': 46, 'max_versions_for_one_person': 3, 'most_changed_person_id': 46, 'most_changed_versions': 3}
+ person_sk  person_id        name branch     plan valid_from   valid_to  is_current
+        48         46 tamaşaçı_46  Xətai standart 2026-01-01 2026-05-31       False
+        49         46 tamaşaçı_46 Səbail  premium 2026-06-01 2026-06-30       False
+        50         46 tamaşaçı_46  Xətai  premium 2026-07-01       None        True
+
+PS> Get-Content out/q_06.csv
+person_id,versions,person_sk,name,branch_name,plan,valid_from,valid_to,is_current
+46,3,48,tamaÅŸaÃ§Ä±_46,XÉ™tai,standart,2026-01-01,2026-05-31,False
+46,3,49,tamaÅŸaÃ§Ä±_46,SÉ™bail,premium,2026-06-01,2026-06-30,False
+46,3,50,tamaÅŸaÃ§Ä±_46,XÉ™tai,premium,2026-07-01,,True

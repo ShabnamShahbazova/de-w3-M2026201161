@@ -1,0 +1,16 @@
+=== Həftə tapşırığı — addım: 06_style_qualify ===
+student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
+whoami  : enleul001\amin
+date    : 2026-12-15 10:19:00 +04:00
+os      : nt  python: 3.12.10
+------------------------------------------------------------------------------
+PS> sqlfluff lint queries/
+All Finished!
+
+PS> python src/qualify_check.py
+02 (alt sorğu)     : 33 sətir, 20.95 ms
+07 (QUALIFY)       : 33 sətir, 9.72 ms
+eyni ölçü          : True
+eyni dəyərlər      : True
+
+QUALIFY ilə nəticə dəyişmir, sadəcə bir alt sorğu (CTE) azalır.

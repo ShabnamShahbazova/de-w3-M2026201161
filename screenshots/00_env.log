@@ -1,0 +1,32 @@
+=== Həftə tapşırığı — addım: 00_env ===
+student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
+whoami  : enleul001\amin
+date    : 2026-12-15 10:18:41 +04:00
+os      : nt  python: 3.12.10
+------------------------------------------------------------------------------
+PS> python --version
+Python 3.12.10
+
+PS> pip list
+Package           Version
+----------------- -------
+duckdb            2.0.1
+duckdb_engine     0.17.0
+numpy             2.5.5
+packaging         26.4
+pandas            3.1.2
+pillow            13.0.0
+pip               26.3.1
+polars            2.2.0
+polars-runtime-32 2.2.0
+pyarrow           26.0.1
+python-dateutil   4.0.0
+SQLAlchemy        2.1.10
+typing_extensions 4.16.0
+tzdata            2026.6
+
+PS> whoami
+enleul001\amin
+
+PS> Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz'
+2026-12-15 10:18:43 +04:00
