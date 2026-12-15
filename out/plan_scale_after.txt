@@ -1,0 +1,24 @@
+╭─ Summary ───────────╮
+│ Total Time: 0.0017s │
+╰─────────────────────╯
+╭─ Projection ─────────────────────────╮
+│ Projections: n, revenue              │
+│ 1 row                            0µs │
+╰───────────────────┬──────────────────╯
+╭─ Ungrouped Aggregate ────────────────╮
+│ Aggregates: count_star(),            │
+│             sum_no_overflow(#0)      │
+│ 1 row                            0µs │
+╰───────────────────┒┎─────────────────╯
+╭─ Projection ──────┚┖─────────────────╮
+│ Projections: revenue                 │
+│ 200 rows                         0µs │
+╰───────────────────┒┎─────────────────╯
+╭─ Table Scan ──────┚┖─────────────────╮
+│ Table: warehouse.main.fact_event_big │
+│ Type: Index Scan                     │
+│ Projections: revenue                 │
+│ Filters: person_sk = 48              │
+│ Row Groups Scanned: 0 / 5            │
+│ 200 rows                         0µs │
+╰──────────────────────────────────────╯
