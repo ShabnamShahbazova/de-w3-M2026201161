@@ -1,0 +1,35 @@
+{
+  "student_id": "2026201161",
+  "lab_dbs": "data/injection_lab_{unsafe,safe}.duckdb (surətlər, sonda silinir)",
+  "results": [
+    {
+      "case": "normal",
+      "payload": "Nəsimi",
+      "unsafe": "1 sətir → Nəsimi (Bakı): 8434 hadisə, 482293.73 AZN",
+      "safe": "1 sətir → Nəsimi (Bakı): 8434 hadisə, 482293.73 AZN"
+    },
+    {
+      "case": "or_tautology",
+      "payload": "X' OR '1'='1",
+      "unsafe": "3 sətir → Nəsimi, Səbail, Xətai",
+      "safe": "0 sətir"
+    },
+    {
+      "case": "union_leak",
+      "payload": "' UNION SELECT city, city, 0, 0 FROM dim_branch --",
+      "unsafe": "1 sətir → Bakı (Bakı): 0 hadisə, 0.00 AZN",
+      "safe": "0 sətir"
+    },
+    {
+      "case": "drop_table",
+      "payload": "X'; DROP TABLE fact_event; --",
+      "unsafe": "0 sətir",
+      "safe": "0 sətir"
+    },
+    {
+      "case": "fact_event_after_drop_attempt",
+      "unsafe": false,
+      "safe": true
+    }
+  ]
+}
