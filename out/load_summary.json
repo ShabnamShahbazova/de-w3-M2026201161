@@ -1,0 +1,28 @@
+{
+  "student_id": "2026201161",
+  "domain": "kinoteatr",
+  "branches": [
+    "Nəsimi",
+    "Səbail",
+    "Xətai"
+  ],
+  "data_range": [
+    "2026-01-01",
+    "2026-11-28"
+  ],
+  "raw_rows": {
+    "people": 800,
+    "items": 300,
+    "events": 25000,
+    "changes": 61
+  },
+  "table_rows": {
+    "dim_date": 332,
+    "dim_branch": 3,
+    "dim_item": 300,
+    "dim_person": 851,
+    "fact_event": 25000
+  },
+  "load_sec": 20.53,
+  "load_method": "SQLAlchemy + duckdb-engine, bütün INSERT-lər parametrli"
+}
