@@ -2,13 +2,17 @@
 
 **Şəbnəm Şahbazova** · ID **2026201161** · qrup **656TR1**
 
-Kodla çəkilmiş variant: [`schema.png`](schema.png) (`python src/draw_schema.py`).
+## Əl ilə çəkilmiş sxem (əsas tələb)
 
-> **Əl ilə çəkilmiş variant.** Tapşırıq sxemin **kağızda əl ilə** çəkilməsini və
-> şəklin küncündə ad, ID və tarixin **əl yazısı** ilə olmasını tələb edir.
-> Həmin fotoşəkil `docs/schema_handdrawn.jpg` kimi bu qovluğa əlavə olunur —
-> aşağıdakı Mermaid və PNG variantları onun **kodla saxlanılan surətidir**
-> (git-də diff kimi izlənə bilsin deyə).
+![Əl ilə çəkilmiş ulduz sxemi](schema_handdrawn.jpg)
+
+A4 vərəqdə qara qələmlə çəkilib, telefonla fotoşəkil çəkilib. Vərəqin yuxarı sağ
+küncündə **əl yazısı** ilə ad, ID, qrup və tarix var:
+*Şəbnəm Şahbazova · M2026201161 · qrup 656TR1 · 15.12.2026*.
+
+Kodla çəkilmiş variant: [`schema.png`](schema.png) (`python src/draw_schema.py`).
+Aşağıdakı Mermaid və PNG variantları əl ilə çəkilmiş sxemin **kodla saxlanılan
+surətidir** (git-də diff kimi izlənə bilsin deyə).
 
 ## Biznes prosesi
 

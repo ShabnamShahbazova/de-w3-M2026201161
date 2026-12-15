@@ -28,9 +28,12 @@ filialı və abunə planı zamanla dəyişir — bu, tarixi hesabatlar üçün
 
 ## 2. Sxem
 
-Əl ilə çəkilmiş sxem: `docs/schema_handdrawn.jpg` (fotoşəkil) · kodla çəkilmiş:
-[`docs/schema.png`](docs/schema.png) · Mermaid:
+Əl ilə çəkilmiş sxem: [`docs/schema_handdrawn.jpg`](docs/schema_handdrawn.jpg)
+(A4 vərəqdə qara qələmlə, küncündə əl yazısı ilə ad/ID/qrup/tarix) · kodla
+çəkilmiş: [`docs/schema.png`](docs/schema.png) · Mermaid:
 [`docs/schema.md`](docs/schema.md).
+
+![Əl ilə çəkilmiş ulduz sxemi](docs/schema_handdrawn.jpg)
 
 | Cədvəl | Sətir | Rolu |
 |---|---|---|

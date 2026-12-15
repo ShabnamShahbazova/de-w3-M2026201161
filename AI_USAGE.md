@@ -34,6 +34,12 @@ saxlanılır.
 > **Əl ilə çəkilmiş sxem** (`docs/schema_handdrawn.jpg`) — kağızda çəkilmiş
 > fotoşəkil; kodla çəkilmiş `docs/schema.png` onu əvəz etmir, yalnız git-də
 > izlənən surətidir.
+>
+> **Sxem eskizi üçün Gemini.** Düzümü (hansı cədvəl harada, hansı ox hara gedir)
+> dəqiqləşdirmək üçün gemini.google.com-da cədvəl siyahısı verilib eskiz
+> istənildi. Kağızdakı sxem həmin eskizə baxılaraq **əl ilə** çəkildi; repoda
+> Gemini-nin şəkli yoxdur — yalnız fotoşəkil var. Sxemin məzmunu (cədvəllər,
+> sütunlar, açarlar) `schema.sql`-dən götürülüb, yəni kodla tutuşdurula bilər.
 
 ## Təkrar yoxlama
 
