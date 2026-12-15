@@ -1,0 +1,16 @@
+{
+  "rows_base": 33,
+  "rows_qualify": 33,
+  "cols": [
+    "year_month",
+    "place",
+    "item_id",
+    "title",
+    "tickets",
+    "revenue"
+  ],
+  "same_shape": true,
+  "same_values": true,
+  "sec_base": 0.021,
+  "sec_qualify": 0.0097
+}
