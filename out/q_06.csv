@@ -1,0 +1,4 @@
+person_id,versions,person_sk,name,branch_name,plan,valid_from,valid_to,is_current
+46,3,48,tamaşaçı_46,Xətai,standart,2026-01-01,2026-05-31,False
+46,3,49,tamaşaçı_46,Səbail,premium,2026-06-01,2026-06-30,False
+46,3,50,tamaşaçı_46,Xətai,premium,2026-07-01,,True
