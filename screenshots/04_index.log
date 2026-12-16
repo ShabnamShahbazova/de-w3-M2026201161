@@ -1,6 +1,6 @@
 === Həftə tapşırığı — addım: 04_index ===
 student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
-whoami  : enleul001\amin
+whoami  : desktop\sebnem
 date    : 2026-12-15 10:21:21 +04:00
 os      : nt  python: 3.12.10
 ------------------------------------------------------------------------------
@@ -18,4 +18,4 @@ HİSSƏ 2 — 500,000 sətir, indeks: idx_big_person ON fact_event_big(person_sk
   sonra: median   0.742 ms  skan ['Index Scan']
   sürət: 2.00×   plan dəyişdi: True
 
-[yazıldı] C:\Users\Amin\Documents\Default Project\de-w3-M2026201161\out\index_demo.json
+[yazıldı] C:\Users\sebnem\Documents\Default Project\de-w3-M2026201161\out\index_demo.json
