@@ -1,6 +1,6 @@
 === Həftə tapşırığı — addım: 00_env ===
 student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
-whoami  : enleul001\amin
+whoami  : desktop\sebnem
 date    : 2026-12-15 10:18:41 +04:00
 os      : nt  python: 3.12.10
 ------------------------------------------------------------------------------
@@ -26,7 +26,7 @@ typing_extensions 4.16.0
 tzdata            2026.6
 
 PS> whoami
-enleul001\amin
+desktop\sebnem
 
 PS> Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz'
 2026-12-15 10:18:43 +04:00
