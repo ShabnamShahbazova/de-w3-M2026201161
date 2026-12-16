@@ -1,6 +1,6 @@
 === Həftə tapşırığı — addım: 05_injection ===
 student : Şəbnəm Şahbazova  |  ID: 2026201161  |  qrup: 656TR1
-whoami  : enleul001\amin
+whoami  : desktop\sebnem
 date    : 2026-12-15 10:18:57 +04:00
 os      : nt  python: 3.12.10
 ------------------------------------------------------------------------------
@@ -16,4 +16,4 @@ dağıdıcı testdən sonra fact_event cədvəli:
   təhlükəli surət : SİLİNDİ (DROP işlədi)
   təhlükəsiz surət: MÖVCUD
 
-[yazıldı] C:\Users\Amin\Documents\Default Project\de-w3-M2026201161\out\injection_demo.json
+[yazıldı] C:\Users\sebnem\Documents\Default Project\de-w3-M2026201161\out\injection_demo.json
