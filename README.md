@@ -22,6 +22,8 @@ Domen: **kinoteatr** (filiallar: Xətai, Nəsimi, Səbail) · DB: **DuckDB 2.0.1
 | `src/index_demo.py` | (f) indeksdən əvvəl/sonra `EXPLAIN ANALYZE` + miqyas testi |
 | `src/injection_demo.py` | SQL injection: sətir birləşdirmə vs parametrli (surət bazada) |
 | `src/qualify_check.py` | `QUALIFY` variantının `02` ilə eyni nəticə verdiyini yoxlayır |
+| `src/capture.py` | Ekran görüntüləri: real çıxışı tutub `screenshots/*.png` yazır |
+| `src/regen_screenshots.py` | Bütün görüntüləri `.log`-lardakı əmrlərlə **yenidən** çəkir |
 | `docs/`, `screenshots/` | sxem sənədləri, `whoami` + `date` + ID görünən görüntülər |
 | `REPORT.md` `DECISIONS.md` `AI_USAGE.md` | hesabat, qərar jurnalı, AI istifadəsi |
 
@@ -39,6 +41,20 @@ python src/scd2.py                # out/scd2_summary.json
 python src/index_demo.py          # (f) indeks nümayişi
 python src/injection_demo.py      # injection nümayişi
 ```
+
+## Ekran görüntülərini yenidən çəkmək
+
+```powershell
+python src/regen_screenshots.py --dry-run   # yalnız plan: hansı addım, hansı əmrlər
+python src/regen_screenshots.py             # hamısını yenidən çək
+python src/regen_screenshots.py 02_queries  # yalnız seçilmiş addım
+```
+
+`screenshots/*.log`-dakı `PS> ...` sətirləri oxunur və `src/capture.py` eyni
+adla yenidən işlədilir: banner-dəki `whoami`, `date`, `pip list`, `python
+--version` **cari maşının** real nəticələri ilə yenilənir. Mətn əl ilə
+dəyişdirilmir — PNG-də də həmin mətn təsvir olunub, ona görə həm log, həm
+şəkil eyni icradan doğmalıdır.
 
 > **Ardıcıllıq vacibdir:** `load.py` bazanı sıfırdan qurur; sorğular ondan sonra
 > işlədilməlidir. `data/` qovluğu repoda yoxdur (`.gitignore`).
